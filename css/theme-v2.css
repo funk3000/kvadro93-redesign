@@ -1,0 +1,34 @@
+/* Вариант 2 «Красный драйв»: цвета логотипа (красный, чёрный, белый), баннеры-карточки как у Яндекса, сторис-полоски. Шрифты: Unbounded (заголовки) + Manrope (текст) */
+html.rd-theme-2{--rd-bg:#ffffff!important;--rd-panel:#f3f3f1!important;--rd-green:#111111!important;--rd-green-d:#000!important;--rd-red:#e3241b!important;--rd-ink:#111!important;--rd-text:#3d3d3d!important;--rd-line:#ececec!important;--rd-r:22px!important}
+html.rd-theme-2 body,html.rd-theme-2 body *:not(svg):not(path):not(i){font-family:'Manrope',Arial,sans-serif!important}
+html.rd-theme-2 body :is(h1,h2,h3,.h1,.h2,.pages-slider__title,.booking__title,.feedback__title,.card__title span:first-child,.main-slider__title),html.rd-theme-2 body .subheader h1{font-family:'Unbounded','Manrope',sans-serif!important;font-weight:800!important;letter-spacing:-.02em!important}
+html.rd-theme-2 .site-header{background:rgba(17,17,17,.92)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+/* главный баннер — скруглённая карточка с отступами, как промо у Яндекса */
+html.rd-theme-2 .main-slider{margin:84px 14px 0!important;border-radius:32px!important;overflow:hidden!important;width:auto!important}
+html.rd-theme-2 .main-slider .swiper-slide:after{background:linear-gradient(100deg,rgba(227,36,27,.88) 0%,rgba(227,36,27,.55) 32%,rgba(0,0,0,.05) 62%)!important}
+html.rd-theme-2 .main-slider .main-slider__title{text-shadow:none!important;text-transform:none}
+html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link{border-radius:999px!important;padding:0 26px!important}
+html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link:first-child{background:#fff!important;color:#111!important}
+html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link:not(:first-child){background:rgba(0,0,0,.28)!important;border:0!important;color:#fff!important;backdrop-filter:blur(8px)}
+/* сторис-полоски */
+.rd-stories{position:absolute;left:24px;right:24px;top:18px;z-index:20;display:flex;gap:6px}
+.rd-stories i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden;font-style:normal}
+.rd-stories i b{display:block;height:100%;width:0;background:#fff}
+.rd-stories i.done b{width:100%}
+.rd-stories i.on b{animation:rdStory 6s linear forwards}
+@keyframes rdStory{to{width:100%}}
+/* экскурсии: крупные скругления, цена-чип */
+html.rd-theme-2 .pages-slider__grid .card{border-radius:24px!important}
+html.rd-theme-2 .pages-slider__grid .card__title .price .current{background:#fff!important;color:#111!important;padding:6px 12px!important;border-radius:999px!important}
+html.rd-theme-2 .pages-slider__grid .card .card__body:after{background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 55%)!important}
+html.rd-theme-2 a.btn,html.rd-theme-2 .btn,html.rd-theme-2 button[type=submit]{border-radius:999px!important}
+html.rd-theme-2 .site-footer{background:#111!important}
+@media (max-width:767px){
+html.rd-theme-2 .main-slider{margin:72px 10px 0!important;border-radius:26px!important}
+html.rd-theme-2 .main-slider .swiper-slide:after{background:linear-gradient(0deg,rgba(227,36,27,.92) 0%,rgba(227,36,27,.5) 35%,rgba(0,0,0,0) 65%)!important}
+.rd-stories{left:16px;right:16px;top:12px}
+html.rd-theme-2 .rd-tabbar{background:#111!important;left:10px!important;right:10px!important;bottom:10px!important;border-radius:24px!important}
+html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic{background:var(--rd-red)!important;box-shadow:0 0 0 5px #111!important}
+html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic svg,html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic svg path{fill:#fff!important}
+html.rd-theme-2 .pages-slider__grid .card__title .price .current{padding:3px 8px!important}
+}

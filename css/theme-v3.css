@@ -1,0 +1,37 @@
+/* Вариант 3 «Ночной офф-роуд»: чёрный фон, красный логотипа как неон, стекло, bento, баннер с ТВ-плашкой. Шрифты: Dela Gothic One (заголовки) + Golos Text (текст) */
+html.rd-theme-3{--rd-bg:#0d0d0e!important;--rd-panel:#18181a!important;--rd-green:#0d0d0e!important;--rd-green-d:#000!important;--rd-red:#ff2d20!important;--rd-ink:#f5f5f5!important;--rd-text:#c9c9cc!important;--rd-muted:#8d8d92!important;--rd-line:#2a2a2d!important;--rd-r:18px!important}
+html.rd-theme-3 body,html.rd-theme-3 body *:not(svg):not(path):not(i){font-family:'Golos Text',Arial,sans-serif!important}
+html.rd-theme-3 body :is(h1,h2,h3,.h1,.h2,.pages-slider__title,.booking__title,.feedback__title,.card__title span:first-child,.main-slider__title),html.rd-theme-3 body .subheader h1{font-family:'Dela Gothic One','Golos Text',sans-serif!important;font-weight:400!important;letter-spacing:0!important}
+html.rd-theme-3 body,html.rd-theme-3 .site-main,html.rd-theme-3 .page{color:var(--rd-text)}
+html.rd-theme-3 body :is(h1,h2,h3,h4,.pages-slider__title){color:#fff!important}
+html.rd-theme-3 .site-header{background:rgba(13,13,14,.6)!important;backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.08)!important}
+/* баннер как ТВ-эфир: красная плашка-«титр» под заголовком и бегущая строка */
+html.rd-theme-3 .main-slider .main-slider__title{display:inline;background:linear-gradient(transparent 62%,rgba(255,45,32,.85) 62%);text-shadow:none!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 6px}
+html.rd-theme-3 .main-slider .swiper-slide:after{background:linear-gradient(0deg,#0d0d0e 0%,rgba(13,13,14,.35) 45%,rgba(13,13,14,.15) 100%)!important}
+html.rd-theme-3 .main-slider .main-slider__cta .main-slider__link:first-child{background:var(--rd-red)!important;box-shadow:0 0 28px rgba(255,45,32,.55)}
+html.rd-theme-3 .main-slider .main-slider__cta .main-slider__link:not(:first-child){background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.25)!important;backdrop-filter:blur(8px)}
+html.rd-theme-3 .main-slider:before{content:"● LIVE  КВАДРО93  ·  ГЕЛЕНДЖИК  ·  КВАДРОЦИКЛЫ  ·  ЭНДУРО  ·  ДЖИППИНГ  ·  КОННЫЕ ПРОГУЛКИ  ·  КВАДРО93  ·  ГЕЛЕНДЖИК  ·  КВАДРОЦИКЛЫ  ·  ЭНДУРО  ·  ДЖИППИНГ";position:absolute;left:0;bottom:0;z-index:15;white-space:nowrap;font:700 12px/30px 'Golos Text',sans-serif;letter-spacing:.12em;color:#fff;background:var(--rd-red);padding:0 0 0 100%;animation:rdTicker 28s linear infinite}
+@keyframes rdTicker{to{transform:translateX(-100%)}}
+.rd-theme-3 .rd-stories{position:absolute;left:24px;right:24px;top:90px;z-index:20;display:flex;gap:6px}
+.rd-theme-3 .rd-stories i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.25);overflow:hidden}
+.rd-theme-3 .rd-stories i b{display:block;height:100%;width:0;background:var(--rd-red)}
+.rd-theme-3 .rd-stories i.done b{width:100%}
+.rd-theme-3 .rd-stories i.on b{animation:rdStory 6s linear forwards}
+@keyframes rdStory{to{width:100%}}
+/* карточки: тёмные, тонкая обводка, красное свечение при наведении */
+html.rd-theme-3 .pages-slider__grid .card{border:1px solid rgba(255,255,255,.08)!important;background:#18181a!important}
+html.rd-theme-3 .pages-slider__grid .card:hover{box-shadow:0 0 0 1px var(--rd-red),0 10px 40px rgba(255,45,32,.25)!important}
+html.rd-theme-3 .pages-slider__grid .card__title .price .current{color:#fff!important}
+html.rd-theme-3 .card,html.rd-theme-3 .booking__body,html.rd-theme-3 .feedback,html.rd-theme-3 .site-aside__sidebar{background:var(--rd-panel)!important;color:var(--rd-text)!important}
+html.rd-theme-3 .page__grid .card--news .card__title,html.rd-theme-3 .page__grid .card--news .card__title *{color:#fff!important}
+html.rd-theme-3 p,html.rd-theme-3 li{color:var(--rd-text)}
+html.rd-theme-3 input,html.rd-theme-3 textarea,html.rd-theme-3 select{background:#222225!important;color:#fff!important;border-color:#333!important}
+html.rd-theme-3 .site-footer{background:#000!important;border-top:1px solid #1f1f22}
+@media (max-width:767px){
+html.rd-theme-3 .main-slider:before{line-height:24px;font-size:10px}
+.rd-theme-3 .rd-stories{top:74px;left:14px;right:14px}
+html.rd-theme-3 .rd-tabbar{background:rgba(20,20,22,.78)!important;backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);border-top:1px solid rgba(255,255,255,.08)!important}
+html.rd-theme-3 .rd-tabbar a.rd-tab--book span.rd-ic{background:var(--rd-red)!important;box-shadow:0 0 0 5px #0d0d0e,0 0 24px rgba(255,45,32,.6)!important}
+html.rd-theme-3 .rd-tabbar a.rd-tab--book span.rd-ic svg,html.rd-theme-3 .rd-tabbar a.rd-tab--book span.rd-ic svg path{fill:#fff!important}
+}
+@media (max-width:767px){html.rd-theme-3 .main-slider .main-slider__content{padding-bottom:40px!important}}

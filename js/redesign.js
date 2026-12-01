@@ -16,7 +16,7 @@
   };
   var bar=document.createElement('nav'); bar.className='rd-tabbar';
   var path=location.pathname.replace(P,'')||'/';
-  ic.tg='<img src="/kvadro93-redesign/img/telegram.svg" alt="Telegram" class="rd-max-ic" width="24" height="24">';
+  ic.tg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.6.7 1.1.3l2.7-2.2 4.8 3.5c.6.4 1.1.2 1.3-.6l3.2-15.3c.3-1.1-.4-1.6-1-1.3z"/><path d="m7.5 13.7 9.8-6.2-7.2 7.3"/></svg>';
   ic.max='<img src="/kvadro93-redesign/img/max.svg" alt="MAX" class="rd-max-ic" width="24" height="24">';
   ic.call2='<svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg>';
   var items=[['tours',P+'/routes/','Экскурсии',path.indexOf('/routes')===0],['tg','https://t.me/Kvadro093','Telegram',false],
@@ -227,3 +227,30 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
   });
 })();
 ;(function(){if(/\/service\//.test(location.pathname))document.documentElement.classList.add("rd-service");document.addEventListener("DOMContentLoaded",function(){if(/\/service\//.test(location.pathname))document.body.classList.add("rd-service")})})();
+// варианты дизайна: ?theme=1|2|3 (запоминается)
+(function(){
+  var P='/kvadro93-redesign';
+  var m=location.search.match(/[?&]theme=([123])/), t=m?m[1]:(localStorage.getItem('rdTheme')||'1');
+  if(m) localStorage.setItem('rdTheme',t);
+  var F={'2':'https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap',
+         '3':'https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600;700;800&display=swap'};
+  if(t!=='1'){
+    document.documentElement.classList.add('rd-theme-'+t);
+    var l=document.createElement('link');l.rel='stylesheet';l.href=F[t];document.head.appendChild(l);
+    var c=document.createElement('link');c.rel='stylesheet';c.href=P+'/css/theme-v'+t+'.css?v=r35';document.head.appendChild(c);
+  }
+  // переключатель вариантов
+  var sw=document.createElement('div');sw.className='rd-variant';
+  sw.innerHTML='<span>Вариант</span>'+['1','2','3'].map(function(n){return '<a href="?theme='+n+'"'+(n===t?' class="on"':'')+'>'+n+'</a>'}).join('');
+  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(sw)}); if(document.body) document.body.appendChild(sw);
+  // «как в сторис»: полоски прогресса на главном баннере
+  window.addEventListener('load',function(){
+    var el=document.querySelector('.main-slider'), s=el&&el.swiper; if(!s||t==='1') return;
+    var n=el.querySelectorAll('.swiper-slide:not(.swiper-slide-duplicate)').length; if(n<2) return;
+    var bar=document.createElement('div');bar.className='rd-stories';
+    for(var i=0;i<n;i++){var b=document.createElement('i');b.innerHTML='<b></b>';bar.appendChild(b)}
+    el.appendChild(bar);
+    function upd(){var k=s.realIndex;[].forEach.call(bar.children,function(x,j){x.className=j<k?'done':(j===k?'on':'')})}
+    s.on('slideChange',upd);upd();
+  });
+})();
