@@ -1,5 +1,5 @@
 /* Вариант 2 «Графит»: как вариант 1, шапка и баннер графитовые, акцент — красный логотипа. Баннер-билет как у Яндекса. Шрифты: RF Dewi Expanded Bold (заголовки) + Onest (текст) */
-html.rd-theme-2{--rd-green:#17181a!important;--rd-green-d:#0e0f10!important;--b-bg:#1d1e21;--b-frame:#2d2f33;--b-card:#ffffff;--b-ink:#ffffff;--b-chip:#f1f1ef;--b-chip-ink:#141414;--b-dot:#e9e9e9;--b-btn:#d9241c;--b-line:rgba(255,255,255,.45);--b-fade:rgba(29,30,33,.75);--b-accent:#ff5a4f;--b-sub:rgba(255,255,255,.72)}
+html.rd-theme-2{--rd-green:#17181a!important;--rd-green-d:#0e0f10!important;--b-bg:#1d1e21;--b-frame:#2d2f33;--b-card:#ffffff;--b-ink:#ffffff;--b-chip:#f1f1ef;--b-chip-ink:#141414;--b-dot:#e9e9e9;--b-btn:#d9241c;--b-line:rgba(255,255,255,.45);--b-fade:rgba(29,30,33,.55);--b-accent:#ff5a4f;--b-sub:rgba(255,255,255,.72)}
 html.rd-theme-2 .site-header{background:#17181a!important}
 html.rd-theme-2 :is(h2,.h2){font-family:"RFDewiExpandedFull","RFDewiExpanded",sans-serif!important;font-weight:700!important}
 /* === баннер: картинка целиком, слева на гармоничном фоне текст в 2–3 строки === */
@@ -34,3 +34,7 @@ html.rd-theme-2 .main-slider .rd-caption,html.rd-theme-2 .h1-nvisible{position:a
 }
 html.rd-theme-2 body header.site-header,html.rd-theme-2 body.rd-overlay .site-header,html.rd-theme-2 body.rd-overlay:not(.rd-scrolled):not(.rd-menu-open) .site-header{background:#17181a!important;background-image:none!important}
 html.rd-theme-2 .main-slider .swiper-button-prev:after,html.rd-theme-2 .main-slider .swiper-button-next:after{color:#fff!important;font-size:16px!important}html.rd-theme-2 .main-slider .swiper-button-prev:before,html.rd-theme-2 .main-slider .swiper-button-next:before{content:'←';color:#fff;font:600 18px/1 Onest,sans-serif;display:flex;align-items:center;justify-content:center;width:100%;height:100%}html.rd-theme-2 .main-slider .swiper-button-next:before{content:'→'}
+/* r42: фото на весь слайдер, сюжет смещён вправо, слева место под надпись */
+html.rd-theme-2 .main-slider .swiper-slide>img{left:0!important;right:0!important;width:100%!important;object-position:78% 50%!important}
+html.rd-theme-2 .main-slider .swiper-slide:after{background:linear-gradient(90deg,var(--b-bg) 0%,var(--b-fade) 30%,transparent 58%)!important}
+@media (max-width:900px){html.rd-theme-2 .main-slider .swiper-slide>img{object-position:center!important}}

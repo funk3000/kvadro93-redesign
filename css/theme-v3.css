@@ -1,5 +1,5 @@
 /* Вариант 3 «Песок»: как вариант 1, тёплый светлый фон, тёмно-коричневая шапка, красные кнопки. Баннер-билет как у Яндекса. Шрифты: RF Dewi Expanded Bold (заголовки) + Onest (текст) */
-html.rd-theme-3{--rd-bg:#f6f2ea!important;--rd-panel:#efe8dc!important;--rd-green:#2a241d!important;--rd-green-d:#1d1913!important;--b-bg:#e8dfd0;--b-frame:#fbf8f2;--b-card:#fffdf9;--b-ink:#221d17;--b-chip:#2a241d;--b-chip-ink:#f6f2ea;--b-dot:#2a241d;--b-btn:#d9241c;--b-line:#bdb3a3;--b-fade:rgba(232,223,208,.8);--b-accent:#c2201a;--b-sub:#5b5247}
+html.rd-theme-3{--rd-bg:#f6f2ea!important;--rd-panel:#efe8dc!important;--rd-green:#2a241d!important;--rd-green-d:#1d1913!important;--b-bg:#e8dfd0;--b-frame:#fbf8f2;--b-card:#fffdf9;--b-ink:#221d17;--b-chip:#2a241d;--b-chip-ink:#f6f2ea;--b-dot:#2a241d;--b-btn:#d9241c;--b-line:#bdb3a3;--b-fade:rgba(232,223,208,.6);--b-accent:#c2201a;--b-sub:#5b5247}
 html.rd-theme-3 body{background:#f6f2ea!important}html.rd-theme-3 .site-header{background:#2a241d!important}
 html.rd-theme-3 :is(h2,.h2){font-family:"RFDewiExpandedFull","RFDewiExpanded",sans-serif!important;font-weight:700!important}
 /* === баннер: картинка целиком, слева на гармоничном фоне текст в 2–3 строки === */
@@ -34,3 +34,7 @@ html.rd-theme-3 .main-slider .rd-caption,html.rd-theme-3 .h1-nvisible{position:a
 }
 html.rd-theme-3 body header.site-header,html.rd-theme-3 body.rd-overlay .site-header,html.rd-theme-3 body.rd-overlay:not(.rd-scrolled):not(.rd-menu-open) .site-header{background:#2a241d!important;background-image:none!important}
 html.rd-theme-3 .main-slider .swiper-button-prev:after,html.rd-theme-3 .main-slider .swiper-button-next:after{color:#fff!important;font-size:16px!important}html.rd-theme-3 .main-slider .swiper-button-prev:before,html.rd-theme-3 .main-slider .swiper-button-next:before{content:'←';color:#fff;font:600 18px/1 Onest,sans-serif;display:flex;align-items:center;justify-content:center;width:100%;height:100%}html.rd-theme-3 .main-slider .swiper-button-next:before{content:'→'}
+/* r42: фото на весь слайдер, сюжет смещён вправо, слева место под надпись */
+html.rd-theme-3 .main-slider .swiper-slide>img{left:0!important;right:0!important;width:100%!important;object-position:78% 50%!important}
+html.rd-theme-3 .main-slider .swiper-slide:after{background:linear-gradient(90deg,var(--b-bg) 0%,var(--b-fade) 30%,transparent 58%)!important}
+@media (max-width:900px){html.rd-theme-3 .main-slider .swiper-slide>img{object-position:center!important}}
