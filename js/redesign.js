@@ -235,7 +235,6 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
   var F={'2':'https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap',
          '3':'https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600;700;800&display=swap'};
   var u=document.createElement('link');u.rel='stylesheet';u.href='https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&display=swap';document.head.appendChild(u);
-  if(t==='1'){document.documentElement.classList.add('rd-theme-1');document.addEventListener('DOMContentLoaded',function(){var i=document.querySelector('.site-header img[src*="new-logo-white"]');if(i)i.src='https://kvadro93.ru/images/new-logo-black.png';});}
   if(t!=='1'){
     document.documentElement.classList.add('rd-theme-'+t);
     var l=document.createElement('link');l.rel='stylesheet';l.href=F[t];document.head.appendChild(l);
