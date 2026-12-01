@@ -1,34 +1,49 @@
-/* Вариант 2 «Красный драйв»: цвета логотипа (красный, чёрный, белый), баннеры-карточки как у Яндекса, сторис-полоски. Шрифты: Unbounded (заголовки) + Manrope (текст) */
-html.rd-theme-2{--rd-bg:#ffffff!important;--rd-panel:#f3f3f1!important;--rd-green:#111111!important;--rd-green-d:#000!important;--rd-red:#e3241b!important;--rd-ink:#111!important;--rd-text:#3d3d3d!important;--rd-line:#ececec!important;--rd-r:22px!important}
-html.rd-theme-2 body,html.rd-theme-2 body *:not(svg):not(path):not(i){font-family:'Manrope',Arial,sans-serif!important}
-html.rd-theme-2 body :is(h1,h2,h3,.h1,.h2,.pages-slider__title,.booking__title,.feedback__title,.card__title span:first-child,.main-slider__title),html.rd-theme-2 body .subheader h1{font-family:'Unbounded','Manrope',sans-serif!important;font-weight:800!important;letter-spacing:-.02em!important}
-html.rd-theme-2 .site-header{background:rgba(17,17,17,.92)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-/* главный баннер — скруглённая карточка с отступами, как промо у Яндекса */
-html.rd-theme-2 .main-slider{margin:84px 14px 0!important;border-radius:32px!important;overflow:hidden!important;width:auto!important}
-html.rd-theme-2 .main-slider .swiper-slide:after{background:linear-gradient(100deg,rgba(227,36,27,.88) 0%,rgba(227,36,27,.55) 32%,rgba(0,0,0,.05) 62%)!important}
-html.rd-theme-2 .main-slider .main-slider__title{text-shadow:none!important;text-transform:none}
-html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link{border-radius:999px!important;padding:0 26px!important}
-html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link:first-child{background:#fff!important;color:#111!important}
-html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link:not(:first-child){background:rgba(0,0,0,.28)!important;border:0!important;color:#fff!important;backdrop-filter:blur(8px)}
-/* сторис-полоски */
-.rd-stories{position:absolute;left:24px;right:24px;top:18px;z-index:20;display:flex;gap:6px}
-.rd-stories i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.35);overflow:hidden;font-style:normal}
-.rd-stories i b{display:block;height:100%;width:0;background:#fff}
-.rd-stories i.done b{width:100%}
-.rd-stories i.on b{animation:rdStory 6s linear forwards}
-@keyframes rdStory{to{width:100%}}
-/* экскурсии: крупные скругления, цена-чип */
-html.rd-theme-2 .pages-slider__grid .card{border-radius:24px!important}
-html.rd-theme-2 .pages-slider__grid .card__title .price .current{background:#fff!important;color:#111!important;padding:6px 12px!important;border-radius:999px!important}
-html.rd-theme-2 .pages-slider__grid .card .card__body:after{background:linear-gradient(0deg,rgba(0,0,0,.7),transparent 55%)!important}
-html.rd-theme-2 a.btn,html.rd-theme-2 .btn,html.rd-theme-2 button[type=submit]{border-radius:999px!important}
-html.rd-theme-2 .site-footer{background:#111!important}
-@media (max-width:767px){
-html.rd-theme-2 .main-slider{margin:72px 10px 0!important;border-radius:26px!important}
-html.rd-theme-2 .main-slider .swiper-slide:after{background:linear-gradient(0deg,rgba(227,36,27,.92) 0%,rgba(227,36,27,.5) 35%,rgba(0,0,0,0) 65%)!important}
-.rd-stories{left:16px;right:16px;top:12px}
-html.rd-theme-2 .rd-tabbar{background:#111!important;left:10px!important;right:10px!important;bottom:10px!important;border-radius:24px!important}
-html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic{background:var(--rd-red)!important;box-shadow:0 0 0 5px #111!important}
-html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic svg,html.rd-theme-2 .rd-tabbar a.rd-tab--book span.rd-ic svg path{fill:#fff!important}
-html.rd-theme-2 .pages-slider__grid .card__title .price .current{padding:3px 8px!important}
+/* Вариант 2 «Графит»: как вариант 1, шапка и баннер графитовые, акцент — красный логотипа. Баннер-билет как у Яндекса. Шрифты: RF Dewi Expanded Bold (заголовки) + Onest (текст) */
+html.rd-theme-2{--rd-green:#17181a!important;--rd-green-d:#0e0f10!important;--b-bg:#1d1e21;--b-frame:#2d2f33;--b-card:#ffffff;--b-ink:#141414;--b-chip:#f1f1ef;--b-chip-ink:#141414;--b-dot:#e9e9e9;--b-btn:#d9241c;--b-line:#cfcfcf}
+html.rd-theme-2 .site-header{background:#17181a!important}
+html.rd-theme-2 :is(h2,.h2){font-family:"RFDewiExpandedFull","RFDewiExpanded",sans-serif!important;font-weight:700!important}
+/* === баннер-билет (как образец Яндекса): фото в рамке слева, карточка с заголовком, пунктир, боковой корешок === */
+html.rd-theme-2 .main-slider{background:var(--b-bg)!important;padding:96px 0 34px!important;margin:0!important}
+html.rd-theme-2 .main-slider .swiper-slide{height:clamp(440px,64vh,600px)!important;display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr) 230px;gap:14px;padding:0 max(24px,calc((100vw - 1280px)/2));box-sizing:border-box;background:transparent!important}
+html.rd-theme-2 .main-slider .swiper-slide:before,html.rd-theme-2 .main-slider .swiper-slide:after{display:none!important}
+html.rd-theme-2 .main-slider .swiper-slide>img{position:relative!important;inset:auto!important;grid-column:1;grid-row:1;width:100%!important;height:100%!important;object-fit:cover;border-radius:120px 120px 120px 120px/90px 90px 90px 90px;border:14px solid var(--b-frame);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 18px 40px rgba(0,0,0,.25);box-sizing:border-box;transform:none!important}
+html.rd-theme-2 .main-slider .main-slider__content{grid-column:2;grid-row:1;position:relative!important;width:auto!important;max-width:none!important;height:auto!important;margin:0!important;padding:44px 48px!important;background:var(--b-card);border-radius:34px;justify-content:center!important;color:var(--b-ink)}
+html.rd-theme-2 .main-slider .main-slider__content:after{content:"";position:absolute;right:-9px;top:26px;bottom:26px;width:4px;background:radial-gradient(circle,var(--b-dot) 2.6px,transparent 3px) 0 0/4px 16px repeat-y}
+html.rd-theme-2 .main-slider .main-slider__content:before{content:"КВАДРО93 · Геленджик";display:inline-block;align-self:flex-start;margin-bottom:22px;padding:9px 16px;border-radius:12px;background:var(--b-chip);color:var(--b-chip-ink);font:600 14px/1 'Onest',sans-serif;letter-spacing:.02em}
+html.rd-theme-2 .main-slider .main-slider__content .main-slider__title,html.rd-theme-2 .main-slider .main-slider__title{font-family:"RFDewiExpandedFull","RFDewiExpanded",sans-serif!important;font-weight:700!important;font-size:clamp(30px,3.4vw,50px)!important;line-height:1.06!important;width:auto!important;color:var(--b-ink)!important;text-shadow:none!important;margin:0 0 30px!important;text-transform:none}
+html.rd-theme-2 .main-slider .main-slider__cta{display:flex;flex-wrap:wrap;gap:10px}
+html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link{border-radius:999px!important;height:50px;padding:0 28px!important;background:var(--b-btn)!important;color:#fff!important;border:0!important}
+html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link+.main-slider__link{background:transparent!important;color:var(--b-ink)!important;box-shadow:inset 0 0 0 1.5px var(--b-line)}
+html.rd-theme-2 .main-slider .swiper-slide>.swiper-lazy-preloader{grid-column:1}
+html.rd-theme-2 .main-slider .swiper-wrapper:after{content:none}
+html.rd-theme-2 .main-slider:after{content:"Подарочный\A сертификат\A\A Дарите\A эмоции —\A любая сумма";white-space:pre;position:absolute;z-index:3;top:96px;right:max(24px,calc((100vw - 1280px)/2));width:230px;height:clamp(440px,64vh,600px);box-sizing:border-box;padding:40px 26px;border-radius:34px;background:var(--b-card);color:var(--b-ink);font:700 19px/1.25 "RFDewiExpandedFull","RFDewiExpanded",sans-serif;display:flex;align-items:flex-start;pointer-events:none}
+html.rd-theme-2 .main-slider .swiper-button-prev,html.rd-theme-2 .main-slider .swiper-button-next{bottom:56px!important;top:auto!important;border-color:var(--b-line)!important;color:var(--b-ink)!important;background:var(--b-card)!important}
+html.rd-theme-2 .main-slider .swiper-button-prev{left:auto!important;right:calc(max(24px,(100vw - 1280px)/2) + 244px + 58px)!important}
+html.rd-theme-2 .main-slider .swiper-button-next{right:calc(max(24px,(100vw - 1280px)/2) + 244px)!important}
+@media (max-width:900px){
+ html.rd-theme-2 .main-slider{padding:76px 0 18px!important}
+ html.rd-theme-2 .main-slider:after{display:none}
+ html.rd-theme-2 .main-slider .swiper-slide{grid-template-columns:1fr;grid-template-rows:230px auto;height:auto!important;padding:0 14px;gap:10px}
+ html.rd-theme-2 .main-slider .swiper-slide>img{grid-row:1;border-width:8px;border-radius:60px/46px}
+ html.rd-theme-2 .main-slider .main-slider__content{grid-column:1;grid-row:2;padding:24px 22px!important;border-radius:26px}
+ html.rd-theme-2 .main-slider .main-slider__content:after{display:none}
+ html.rd-theme-2 .main-slider .main-slider__content:before{margin-bottom:14px;font-size:12px}
+ html.rd-theme-2 .main-slider .main-slider__title{font-size:26px!important;margin-bottom:18px!important}
+ html.rd-theme-2 .main-slider .main-slider__cta .main-slider__link{height:44px;padding:0 20px!important;font-size:14px!important}
+ html.rd-theme-2 .main-slider .swiper-button-prev,html.rd-theme-2 .main-slider .swiper-button-next{display:none!important}
 }
+html.rd-theme-2 .h1-nvisible{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;margin:-1px!important;padding:0!important}
+html.rd-theme-2 .main-slider .main-slider__title{word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+html.rd-theme-2 .main-slider .main-slider__content .main-slider__title,html.rd-theme-2 .main-slider .main-slider__title{font-size:clamp(28px,2.7vw,42px)!important}
+html.rd-theme-2 .main-slider .swiper-slide>img{color:transparent;background:var(--b-frame)}
+html.rd-theme-2 .main-slider .swiper-button-prev:after,html.rd-theme-2 .main-slider .swiper-button-next:after{color:var(--b-ink)!important;font-size:16px!important}
+@media (max-width:900px){html.rd-theme-2 .main-slider .main-slider__title{font-size:26px!important}}
+html.rd-theme-2 :is(.site-header,.site-header.is-scrolled,.header-mobile,header){background:#17181a!important}
+html.rd-theme-2 body header.site-header,html.rd-theme-2 body header.site-header.is-scrolled{background:#17181a!important;background-image:none!important}
+html.rd-theme-2 .main-slider .rd-caption{display:none!important}
+html.rd-theme-2 .main-slider .swiper-button-prev:before,html.rd-theme-2 .main-slider .swiper-button-next:before{content:"←";color:var(--b-ink);font:600 18px/1 Onest,sans-serif;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+html.rd-theme-2 .main-slider .swiper-button-next:before{content:"→"}
+@media (max-width:900px){html.rd-theme-2 .main-slider .main-slider__content{min-height:0!important;justify-content:flex-start!important}}
+html.rd-theme-2 body.rd-overlay:not(.rd-scrolled):not(.rd-menu-open) .site-header,html.rd-theme-2 body.rd-overlay .site-header{background:#17181a!important}
+@media (max-width:900px){html.rd-theme-2 .main-slider .swiper-slide{height:auto!important;align-items:start}html.rd-theme-2 .main-slider .main-slider__content{height:auto!important;align-self:start}}
+@media (max-width:900px){html.rd-theme-2 .main-slider,html.rd-theme-2 .main-slider .swiper,html.rd-theme-2 .main-slider .swiper-wrapper,html.rd-theme-2 .main-slider .swiper-container{height:auto!important;min-height:0!important}}
