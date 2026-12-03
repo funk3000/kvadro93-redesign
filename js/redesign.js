@@ -7,18 +7,27 @@
     if(burger) w.insertBefore(a,burger); else w.appendChild(a);
   }
   // нижнее меню (мобильная версия)
-  var ic={
-    home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>',
-    tours:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
-    book:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>',
-    call:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
-    menu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>'
-  };
+  // r44: единый набор двухцветных line-иконок (24×24, линия 1.7, акцент — вторым цветом)
+  var I=window.RDI=(function(){
+    var o='<svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="rdi">', c='</svg>';
+    var maxOuter='M50.7571 0.261719C78.2929 0.261719 99.8857 22.5974 99.8857 50.1474C99.8857 77.6974 77.6071 99.4903 51.0214 99.4903C41.5857 99.4903 37.0143 98.1617 29.65 92.9474C29.1429 92.5903 28.45 92.6831 28.0214 93.1403C22.3571 99.1831 7.85 103.426 7.18571 95.176C7.18571 80.7903 0 71.4474 0 49.876C0 21.5546 23.2214 0.261719 50.7571 0.261719Z';
+    var maxInner='M51.5286 24.8117C38.4643 24.126 28.2643 33.1974 26.0143 47.3831C24.15 59.1332 27.45 73.4546 30.2786 74.176C31.4786 74.4832 34.3571 72.276 36.4571 70.2974C36.85 69.926 37.45 69.8617 37.9071 70.1474C41.1786 72.1474 44.8786 73.6474 48.9571 73.8617C62.3714 74.5617 74.2571 64.0617 74.9643 50.6474C75.6643 37.2331 64.9429 25.5046 51.5286 24.8046Z';
+    return {
+      tours:o+'<path class="i1" d="M2.8 19.2 8.6 10l3.9 5.6 2.6-3.6 6.1 7.2z"/><circle class="i2" cx="16.6" cy="5.8" r="2.1"/>'+c,
+      tg:o+'<path class="i1" d="M20.9 4.2 3.3 11.1c-.9.35-.85 1.5.05 1.75l4.3 1.3 1.65 5.1c.22.7 1.1.9 1.6.38l2.45-2.45 4.55 3.35c.6.45 1.45.1 1.6-.62l2.85-13.4c.2-.95-.6-1.6-1.45-1.3z"/><path class="i2" d="m7.7 14.1 9.4-6-6.5 7.1-.4 3.6"/>'+c,
+      max:'<svg viewBox="-8 -8 116 116" fill="none" aria-hidden="true" class="rdi"><path class="i1" vector-effect="non-scaling-stroke" stroke-width="1.7" stroke-linejoin="round" d="'+maxOuter+'"/><path class="i2" vector-effect="non-scaling-stroke" stroke-width="1.7" stroke-linejoin="round" d="'+maxInner+'"/></svg>',
+      call:o+'<path class="i1" d="M20.5 16.6v2.6a1.8 1.8 0 0 1-2 1.8A17.6 17.6 0 0 1 3 5.5a1.8 1.8 0 0 1 1.8-2h2.6a1.8 1.8 0 0 1 1.8 1.5c.1.8.3 1.6.6 2.4a1.8 1.8 0 0 1-.4 1.9L8.3 10.4a14.4 14.4 0 0 0 5.3 5.3l1.1-1.1a1.8 1.8 0 0 1 1.9-.4c.8.3 1.6.5 2.4.6a1.8 1.8 0 0 1 1.5 1.8z"/><path class="i2" d="M14.6 3.2a6.8 6.8 0 0 1 6.2 6.2M14.4 6.6a3.4 3.4 0 0 1 3 3"/>'+c,
+      vk:o+'<rect class="i1" x="3" y="3" width="18" height="18" rx="5.5"/><path class="i2" d="M7.2 9c.3 3.7 2.2 6 5.2 6M12.2 9v6M12.2 12.1c1.4-.2 2.7-1.5 3.1-3.1M12.2 12.1c1.5.3 2.8 1.4 3.4 2.9"/>'+c,
+      dzen:o+'<circle class="i1" cx="12" cy="12" r="9"/><path class="i2" d="M12 6.2c.3 3.1 2.7 5.5 5.8 5.8-3.1.3-5.5 2.7-5.8 5.8-.3-3.1-2.7-5.5-5.8-5.8 3.1-.3 5.5-2.7 5.8-5.8z"/>'+c,
+      rutube:o+'<rect class="i1" x="3" y="3" width="18" height="18" rx="5.5"/><path class="i2" d="M9 16.5v-9h3.9a2.3 2.3 0 0 1 0 4.6H9M12.2 12.1l3 4.4"/>'+c,
+      menu:o+'<path class="i1" d="M4 7h16M4 12h16"/><path class="i2" d="M4 17h9"/>'+c,
+      mail:o+'<rect class="i1" x="3" y="5" width="18" height="14" rx="3"/><path class="i2" d="m4 7.5 8 5.5 8-5.5"/>'+c,
+      pin:o+'<path class="i1" d="M12 21s-7-6.1-7-11.3A7 7 0 0 1 19 9.7C19 14.9 12 21 12 21z"/><circle class="i2" cx="12" cy="9.7" r="2.4"/>'+c
+    };
+  })();
+  var ic={tours:I.tours,tg:I.tg,max:I.max,menu:I.menu,call2:I.call};
   var bar=document.createElement('nav'); bar.className='rd-tabbar';
   var path=location.pathname.replace(P,'')||'/';
-  ic.tg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21.5 3.5 2.8 10.7c-.9.4-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.6.7 1.1.3l2.7-2.2 4.8 3.5c.6.4 1.1.2 1.3-.6l3.2-15.3c.3-1.1-.4-1.6-1-1.3z"/><path d="m7.5 13.7 9.8-6.2-7.2 7.3"/></svg>';
-  ic.max='<img src="/kvadro93-redesign/img/max.svg" alt="MAX" class="rd-max-ic" width="24" height="24">';
-  ic.call2='<svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1z"/></svg>';
   var items=[['tours',P+'/routes/','Экскурсии',path.indexOf('/routes')===0],['tg','https://t.me/Kvadro093','Telegram',false],
     ['book','tel:+79892930093','Позвонить',false],['max','https://max.ru/u/f9LHodD0cOKVnJrbNaiBYKaSkGXD50Hrnkpy2an6lYyEIKZ19aJoTVMYNNI','MAX',false],['menu','#','Меню',false]];
   items.forEach(function(it){
@@ -91,6 +100,7 @@ function bind(z){
   });
 }
 function run(){
+  if(/\/contacts\/?$/.test(location.pathname)) return; // r44: контакты не прячем под «Читать далее»
   document.querySelectorAll('.page.page--default').forEach(function(host){
     if(host.querySelector('.zip-text')) return;
     var runs=[],cur=[];
@@ -133,11 +143,11 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
 (function(){
   document.querySelectorAll('.site-aside__whatsapp').forEach(function(d){
     d.className='site-aside__max';
-    d.innerHTML='<a href="https://max.ru/u/f9LHodD0cOKVnJrbNaiBYKaSkGXD50Hrnkpy2an6lYyEIKZ19aJoTVMYNNI" target="_blank" rel="nofollow"><img src="/kvadro93-redesign/img/max.svg" alt="MAX" class="rd-max-ic" width="24" height="24"><span>Написать в MAX</span></a>';
+    d.innerHTML='<a href="https://max.ru/u/f9LHodD0cOKVnJrbNaiBYKaSkGXD50Hrnkpy2an6lYyEIKZ19aJoTVMYNNI" target="_blank" rel="nofollow"><span>MAX</span></a>';
   });
   document.querySelectorAll('.site-aside__telegram a').forEach(function(a){a.href='https://t.me/Kvadro093';a.querySelector('span')&&(a.querySelector('span').textContent='Написать в Telegram');});
   document.querySelectorAll('a[href*="wa.me"],a[href*="whatsapp"]').forEach(function(a){
-    if(a.closest('.zip-text,.page--default>p,.page--default li')) {a.href='https://t.me/Kvadro093';a.textContent='Telegram';}
+    if(a.closest('.zip-text,p,li')) {a.href='https://t.me/Kvadro093';a.textContent='Telegram';}
     else a.style.display='none';
   });
 })();
@@ -227,30 +237,87 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
   });
 })();
 ;(function(){if(/\/service\//.test(location.pathname))document.documentElement.classList.add("rd-service");document.addEventListener("DOMContentLoaded",function(){if(/\/service\//.test(location.pathname))document.body.classList.add("rd-service")})})();
-// варианты дизайна: ?theme=1|2|3 (запоминается)
+// варианты дизайна: ?theme=1|2|3 (запоминается). r44: шрифты свои (fonts/*.woff2), без сторис-полосок
 (function(){
   var P='/kvadro93-redesign';
   var m=location.search.match(/[?&]theme=([123])/), t=m?m[1]:(localStorage.getItem('rdTheme')||'1');
   if(m) localStorage.setItem('rdTheme',t);
-  var F={'2':'https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap',
-         '3':'https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Golos+Text:wght@400;500;600;700;800&display=swap'};
   if(t!=='1'){
     document.documentElement.classList.add('rd-theme-'+t);
-    var l=document.createElement('link');l.rel='stylesheet';l.href=F[t];document.head.appendChild(l);
-    var c=document.createElement('link');c.rel='stylesheet';c.href=P+'/css/theme-v'+t+'.css?v=r42';document.head.appendChild(c);
+    var c=document.createElement('link');c.rel='stylesheet';c.href=P+'/css/theme-v'+t+'.css?v=r44';document.head.appendChild(c);
   }
   // переключатель вариантов
   var sw=document.createElement('div');sw.className='rd-variant';
   sw.innerHTML='<span>Вариант</span>'+['1','2','3'].map(function(n){return '<a href="?theme='+n+'"'+(n===t?' class="on"':'')+'>'+n+'</a>'}).join('');
-  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(sw)}); if(document.body) document.body.appendChild(sw);
-  // «как в сторис»: полоски прогресса на главном баннере
-  window.addEventListener('load',function(){
-    var el=document.querySelector('.main-slider'), s=el&&el.swiper; if(!s||t==='1') return;
-    var n=el.querySelectorAll('.swiper-slide:not(.swiper-slide-duplicate)').length; if(n<2) return;
-    var bar=document.createElement('div');bar.className='rd-stories';
-    for(var i=0;i<n;i++){var b=document.createElement('i');b.innerHTML='<b></b>';bar.appendChild(b)}
-    el.appendChild(bar);
-    function upd(){var k=s.realIndex;[].forEach.call(bar.children,function(x,j){x.className=j<k?'done':(j===k?'on':'')})}
-    s.on('slideChange',upd);upd();
-  });
+  function addSw(){ if(!sw.parentNode) document.body.appendChild(sw); }
+  if(document.body) addSw(); else document.addEventListener('DOMContentLoaded',addSw);
+  if(t==='1') return;
+  // баннер 2/3: метка + заголовок в 2 строки + подстрока (текст на фото, как promam.store)
+  var D={
+    'Квадроциклы':['в горах Геленджика','Маршруты с инструктором по лесам, рекам и перевалам.'],
+    'КвадроГИГАНТЫ':['по бездорожью','Катание на квадрогигантах и вездеходах — для всей компании.'],
+    'Конные прогулки':['по лесу и горам','Неспешные маршруты верхом по окрестностям Геленджика.'],
+    'Эндуро - научим любого за 1 час':['','Прокат мотоциклов эндуро и обучение с инструктором.'],
+    'Новая локация':['драйв-парка','Новые маршруты и места для поездок КВАДРО93.'],
+    'Кафе':['в драйв-парке','Отдых и еда после маршрута — прямо на месте.'],
+    'Развлечения для детей':['','Детские маршруты и праздники в драйв-парке.'],
+    'Подарочные сертификаты КВАДРО93':['','Подарите поездку на квадроцикле, эндуро или верхом.'],
+    'Электробайки':['Surron','Тихие и мощные электробайки — прокат в Геленджике.'],
+    'Блог о лучших местах и мероприятиях в Геленджике':['','Идеи, маршруты и события побережья.']
+  };
+  function hero(){
+    document.querySelectorAll('.main-slider .main-slider__content').forEach(function(c){
+      if(c.querySelector('.rd-kick')) return;
+      var tl=c.querySelector('.main-slider__title'); if(!tl) return;
+      var raw=tl.textContent.replace(/\s+/g,' ').trim(), d=D[raw]||['',''];
+      if(raw==='Эндуро - научим любого за 1 час'){ tl.innerHTML='Эндуро <span class="rd-acc">научим любого за&nbsp;1&nbsp;час</span>'; }
+      else if(d[0]){ tl.textContent=raw+' '; var s=document.createElement('span'); s.className='rd-acc'; s.textContent=d[0]; tl.appendChild(s); }
+      var k=document.createElement('div'); k.className='rd-kick'; k.innerHTML='<i></i>КВАДРО93 · Геленджик';
+      c.insertBefore(k,c.firstChild);
+      if(d[1]){ var sub=document.createElement('p'); sub.className='rd-sub'; sub.textContent=d[1]; tl.parentNode.insertBefore(sub,tl.nextSibling); }
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',hero); else hero();
+  window.addEventListener('load',hero);
+})();
+// r44: соцсети и телефон — единые двухцветные line-иконки во всех вариантах
+(function(){
+  var I=window.RDI; if(!I) return;
+  var MAXU='https://max.ru/u/f9LHodD0cOKVnJrbNaiBYKaSkGXD50Hrnkpy2an6lYyEIKZ19aJoTVMYNNI';
+  function run(){
+    var links=document.querySelector('.site-aside__links');
+    if(links&&!links.classList.contains('rd-soc')){
+      links.classList.add('rd-soc');
+      if(!links.querySelector('.site-aside__max')){
+        var m=document.createElement('div');m.className='site-aside__max';
+        m.innerHTML='<a href="'+MAXU+'" target="_blank" rel="nofollow"><span>MAX</span></a>';
+        var tg=links.querySelector('.site-aside__telegram'); if(tg&&tg.nextSibling) links.insertBefore(m,tg.nextSibling); else links.appendChild(m);
+      }
+      [['telegram','tg','Telegram'],['max','max','MAX'],['vk','vk','ВКонтакте'],['dzen','dzen','Дзен'],['rutube','rutube','Rutube']].forEach(function(k){
+        var d=links.querySelector('.site-aside__'+k[0]); if(!d) return;
+        var a=d.querySelector('a'); if(!a) return;
+        [].slice.call(d.querySelectorAll(':scope>svg,:scope>img')).forEach(function(x){x.remove()});
+        a.innerHTML=I[k[1]]+'<span>'+k[2]+'</span>'; a.className='rd-soc__a rd-soc--'+k[1];
+      });
+    }
+    document.querySelectorAll('.call-button-fixed').forEach(function(b){ if(!b.querySelector('.rdi')) b.innerHTML=I.call; });
+    // подвал: строка соцсетей под адресом
+    var fa=document.querySelector('.site-footer .footer-address');
+    if(fa&&!document.querySelector('.rd-fsoc')){
+      var r=document.createElement('div'); r.className='rd-fsoc';
+      [['https://t.me/Kvadro093','tg','Telegram'],[MAXU,'max','MAX'],['https://vk.com/kvadrogelendzhik','vk','ВКонтакте'],['https://dzen.ru/parkkvadro93','dzen','Дзен']].forEach(function(x){
+        var a=document.createElement('a'); a.href=x[0]; a.target='_blank'; a.rel='nofollow noopener'; a.title=x[2]; a.setAttribute('aria-label',x[2]); a.innerHTML=I[x[1]]; r.appendChild(a);
+      });
+      fa.parentNode.insertBefore(r,fa.nextSibling);
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();
+// r44: если вариант картинки слайдера битый (на kvadro93.ru 72fec0a7250ac93c-1600.webp пустой) — берём исходный jpg
+(function(){
+  document.addEventListener('error',function(e){
+    var i=e.target; if(!i||i.tagName!=='IMG'||i.dataset.rdFix) return;
+    var ss=i.getAttribute('srcset')||''; var m=ss.match(/(https:[^\s,]+\.jpe?g)/i); if(!m) return;
+    i.dataset.rdFix=1; i.removeAttribute('srcset'); i.src=m[1];
+  },true);
 })();
