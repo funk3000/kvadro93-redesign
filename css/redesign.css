@@ -992,3 +992,42 @@ html body .call-button-fixed svg.rdi{width:24px!important;height:24px!important}
 .rd-fsoc svg.rdi{width:24px;height:24px}
 html body .rd-tabbar a.is-active span{font-weight:500!important}
 @media (max-width:900px){.rd-fsoc{justify-content:center}}
+
+/* ===== r45: вариант 1 — дотяжка по видео заказчицы (эталон — «редизайн» после 0:16.7) ===== */
+/* 1. бургер на ПК — три линии разной длины без подложки (как на видео) */
+@media (min-width:901px){
+ html.rd-theme-1 body .site-header #burger{width:30px!important;height:22px!important;border-radius:0!important;background:none!important;border:0!important;position:relative!important;padding:0!important}
+ html.rd-theme-1 body .site-header #burger:hover{background:none!important;opacity:.75}
+ html.rd-theme-1 body .site-header #burger span{position:absolute!important;left:auto!important;right:0!important;height:2px!important;border-radius:2px!important;background:#fff!important}
+ html.rd-theme-1 body .site-header #burger span:nth-child(1){top:3px!important;width:30px!important}
+ html.rd-theme-1 body .site-header #burger span:nth-child(2){top:10px!important;width:20px!important}
+ html.rd-theme-1 body .site-header #burger span:nth-child(3){top:17px!important;width:26px!important}
+ html.rd-theme-1 body .site-header__logo img{height:42px!important}
+}
+/* 2. доп.услуги списком: бейдж «Новинка!» на фото слева сверху, ховер — светлая плашка */
+html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card.card--news{position:relative!important;padding:10px!important;border-radius:10px!important;transition:background .2s ease}
+html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card.card--news:hover{background:#efede5!important}
+html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news:hover .card__title span:first-child{color:var(--rd-ink)!important}
+html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{position:absolute!important;top:10px!important;left:10px!important;margin:0!important;z-index:3;padding:4px 6px!important;border-radius:6px 0 6px 0!important;background:#b81f2a!important;color:#fff!important;font-size:10px!important;font-weight:800!important;text-transform:none!important;letter-spacing:0!important;line-height:1!important}
+@media (min-width:901px){
+ html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__body{grid-template-columns:100px 1fr}
+ html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__body>div:first-child,html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__image,html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news img{width:100px!important;height:74px!important}
+ html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__body>div:first-child{border-radius:6px!important}
+}
+/* 3. текстовый блок: тёплая бежевая плашка, «Читать далее…» — тёмная таблетка */
+html.rd-theme-1 body .zip-text,html.rd-theme-1 body .wp-block-kvadro93-zip-text{background:#eeece1!important}
+html.rd-theme-1 body .zip-text .zip-text__more{border-radius:999px!important;background:#1e1a17!important;color:#fff!important}
+/* 4. города: плашки со скруглением 6px (не таблетки), тёплый серый */
+html.rd-theme-1 body #content section a{border-radius:6px!important;background:#e9e8df!important;color:var(--rd-ink)!important}
+html.rd-theme-1 body #content section a:hover{background:var(--rd-green)!important;color:#fff!important}
+/* 5. подвал: юр.строки слева, как на видео */
+@media (min-width:901px){
+ html.rd-theme-1 body .site-footer div[style*="text-align: center"]{text-align:left!important;width:var(--rd-w);max-width:calc(100vw - 56px);margin-left:auto!important;margin-right:auto!important}
+}
+/* 6. кнопка «наверх» — компактный тёмный круг 48px */
+@media (min-width:901px){
+ html.rd-theme-1 body .multibutton .multibutton__wrapper{width:48px}
+ html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop{width:48px;height:48px;background:#1e1f1d}
+ html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop svg{width:22px;height:22px}
+}
+@media (max-width:900px){html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{font-size:8px!important;padding:3px 4px!important;max-width:78px;white-space:nowrap;overflow:hidden}}

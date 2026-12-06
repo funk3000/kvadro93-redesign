@@ -242,9 +242,10 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
   var P='/kvadro93-redesign';
   var m=location.search.match(/[?&]theme=([123])/), t=m?m[1]:(localStorage.getItem('rdTheme')||'1');
   if(m) localStorage.setItem('rdTheme',t);
+  if(t==='1') document.documentElement.classList.add('rd-theme-1');
   if(t!=='1'){
     document.documentElement.classList.add('rd-theme-'+t);
-    var c=document.createElement('link');c.rel='stylesheet';c.href=P+'/css/theme-v'+t+'.css?v=r44';document.head.appendChild(c);
+    var c=document.createElement('link');c.rel='stylesheet';c.href=P+'/css/theme-v'+t+'.css?v=r45';document.head.appendChild(c);
   }
   // переключатель вариантов
   var sw=document.createElement('div');sw.className='rd-variant';
