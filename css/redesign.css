@@ -1030,4 +1030,7 @@ html.rd-theme-1 body #content section a:hover{background:var(--rd-green)!importa
  html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop{width:48px;height:48px;background:#1e1f1d}
  html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop svg{width:22px;height:22px}
 }
-@media (max-width:900px){html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{font-size:8px!important;padding:3px 4px!important;max-width:78px;white-space:nowrap;overflow:hidden}}
+@media (max-width:900px){html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{font-size:8.5px!important;padding:3px 5px!important;width:auto!important;max-width:70px!important;white-space:nowrap;overflow:hidden}}
+html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{min-width:0!important;-webkit-clip-path:none!important;clip-path:none!important}
+/* r45: на телефоне «наверх» над нижней панелью, компактная */
+@media (max-width:900px){html.rd-theme-1 body .multibutton{bottom:96px!important;right:14px!important}html.rd-theme-1 body .multibutton .multibutton__wrapper{width:40px}html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop{width:40px;height:40px;background:#1e1f1d}html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop svg{width:20px;height:20px}}
