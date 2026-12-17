@@ -1070,3 +1070,7 @@ html body .rd-tabbar a.rd-tab--book span.rd-ic svg path{fill:var(--rd-green)!imp
 html body .rd-tabbar a.rd-tab--book b{color:#fff!important}
 }
 @media (max-width:900px){.rd-loyal{grid-template-columns:1fr!important;padding:24px 20px!important;margin:32px 0!important}html body .rd-loyal img.rd-qr{width:200px!important;max-width:200px!important}}
+/* r47 (2026-12-17): бейдж «Новинка!» везде целиком — без обрезки текста, на всех вариантах и экранах */
+html body .card__new,html body .page__grid .card--news .card__new,html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new,html body .page__grid.grid.rd-mosaic .card--news .card__new{display:inline-flex!important;align-items:center!important;justify-content:center!important;height:auto!important;min-height:0!important;max-height:none!important;width:auto!important;min-width:0!important;max-width:none!important;padding:5px 9px!important;font-size:10px!important;line-height:1.2!important;letter-spacing:.04em!important;white-space:nowrap!important;overflow:visible!important;text-overflow:clip!important;-webkit-clip-path:none!important;clip-path:none!important;transform:none!important;border-radius:6px!important;background:#b81f2a!important;color:#fff!important;box-sizing:border-box!important}
+html body .card__new:before,html body .card__new:after{display:none!important}
+@media (max-width:900px){html body .card__new,html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{font-size:9px!important;padding:4px 7px!important;max-width:none!important}}
