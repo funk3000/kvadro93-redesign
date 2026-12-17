@@ -331,3 +331,15 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fix); else fix();
   setTimeout(fix,1200);
 })();
+// r47: полоска быстрых переходов на главном баннере
+(function(){
+  function add(){
+    var s=document.querySelector('.main-slider'); if(!s||s.querySelector('.rd-hero-strip')) return;
+    var B='/kvadro93-redesign';
+    var items=[['Квадро-ГИГАНТЫ',B+'/vezdehod-amfibiya-sokol/'],['Квадроциклы',B+'/routes/'],['Эндуро',B+'/enduro-prokat/'],['Конные прогулки',B+'/konnye-progulki/'],['Гид по квадроциклам',B+'/kvadrocikly-v-gelendzhike-gid/'],['Гид по эндуро',B+'/enduro-v-gelendzhike-gid/']];
+    var d=document.createElement('div'); d.className='rd-hero-strip';
+    d.innerHTML='<div class="rd-hero-strip__in">'+items.map(function(i){return '<a href="'+i[1]+'">'+i[0]+'</a>'}).join('')+'</div>';
+    s.appendChild(d);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
+})();
