@@ -1034,3 +1034,39 @@ html.rd-theme-1 body #content section a:hover{background:var(--rd-green)!importa
 html.rd-theme-1 body .page__grid:not(.rd-mosaic) .card--news .card__new{min-width:0!important;-webkit-clip-path:none!important;clip-path:none!important}
 /* r45: на телефоне «наверх» над нижней панелью, компактная */
 @media (max-width:900px){html.rd-theme-1 body .multibutton{bottom:96px!important;right:14px!important}html.rd-theme-1 body .multibutton .multibutton__wrapper{width:40px}html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop{width:40px;height:40px;background:#1e1f1d}html.rd-theme-1 body .multibutton .multibutton__link.multibutton__link--totop svg{width:20px;height:20px}}
+
+/* ===== r46 (2026-12-17): дизайн-проход по варианту 1 ===== */
+/* 1) все блоки тела — на всю ширину контентного прямоугольника */
+.rd-loyal{max-width:none!important;width:100%!important;margin:48px 0!important;padding:44px 48px!important;grid-template-columns:minmax(0,1fr) 260px!important;box-sizing:border-box}
+html body .rd-loyal img.rd-qr{width:260px!important;max-width:260px!important}
+#content section>div,.page section>div{max-width:none!important}
+.page>section{margin-left:0!important;margin-right:0!important;border-radius:var(--rd-r)}
+/* 2) ритм секций: убираем лишнюю пустоту перед «Остались вопросы?» */
+.feedback{padding:64px 20px 40px!important}
+/* 3) фирменные цветные иконки связи — как в магазине (Telegram, MAX, VK, Дзен) */
+html body svg.rdi.rdb,html body svg.rdi.rdb *{stroke:none!important}
+html body svg.rdi.rdb .rdb-tg{fill:#2AABEE!important}
+html body svg.rdi.rdb .rdb-max{fill:url(#rd-maxg)!important}
+html body svg.rdi.rdb .rdb-vk{fill:#0077FF!important}
+html body svg.rdi.rdb .rdb-dz{fill:#000!important}
+html body svg.rdi.rdb .rdb-w{fill:#fff!important}
+.rd-fsoc{gap:12px!important;margin:16px 0 20px!important}
+.rd-fsoc a{opacity:1!important;transition:transform .2s,filter .2s!important}
+html body .rd-fsoc a svg.rdi{width:34px!important;height:34px!important}
+html body .rd-fsoc a.rdb--dzen svg .rdb-dz{fill:#fff!important}
+html body .rd-fsoc a.rdb--dzen svg .rdb-w{fill:#000!important}
+.rd-fsoc a:hover{transform:translateY(-2px)!important;filter:brightness(1.08)}
+/* 4) планшет 768–900: нижняя панель такая же, как на телефоне (была белая с невидимыми подписями) */
+@media (min-width:768px) and (max-width:900px){
+/* нижняя панель как в приложении: два цвета — тёмно-зелёный и белый */
+html body .rd-tabbar{background:var(--rd-green)!important;border-top:0!important;border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(10,25,17,.18)!important}
+html body .rd-tabbar a,html body .rd-tabbar a span,html body .rd-tabbar a b{color:rgba(255,255,255,.72)!important}
+html body .rd-tabbar a.is-active,html body .rd-tabbar a.is-active span{color:#fff!important}
+html body .rd-tabbar a.is-active span{font-weight:600!important}
+html body .rd-tabbar a>img{filter:brightness(0) invert(1)!important;opacity:.72}
+html body .rd-tabbar a.rd-tab--book span.rd-ic{background:#fff!important;box-shadow:0 0 0 5px var(--rd-green)!important;margin-top:-22px!important}
+html body .rd-tabbar a.rd-tab--book span.rd-ic svg{fill:var(--rd-green)!important;width:22px;height:22px}
+html body .rd-tabbar a.rd-tab--book span.rd-ic svg path{fill:var(--rd-green)!important}
+html body .rd-tabbar a.rd-tab--book b{color:#fff!important}
+}
+@media (max-width:900px){.rd-loyal{grid-template-columns:1fr!important;padding:24px 20px!important;margin:32px 0!important}html body .rd-loyal img.rd-qr{width:200px!important;max-width:200px!important}}

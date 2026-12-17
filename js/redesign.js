@@ -14,17 +14,18 @@
     var maxInner='M51.5286 24.8117C38.4643 24.126 28.2643 33.1974 26.0143 47.3831C24.15 59.1332 27.45 73.4546 30.2786 74.176C31.4786 74.4832 34.3571 72.276 36.4571 70.2974C36.85 69.926 37.45 69.8617 37.9071 70.1474C41.1786 72.1474 44.8786 73.6474 48.9571 73.8617C62.3714 74.5617 74.2571 64.0617 74.9643 50.6474C75.6643 37.2331 64.9429 25.5046 51.5286 24.8046Z';
     return {
       tours:o+'<path class="i1" d="M2.8 19.2 8.6 10l3.9 5.6 2.6-3.6 6.1 7.2z"/><circle class="i2" cx="16.6" cy="5.8" r="2.1"/>'+c,
-      tg:o+'<path class="i1" d="M20.9 4.2 3.3 11.1c-.9.35-.85 1.5.05 1.75l4.3 1.3 1.65 5.1c.22.7 1.1.9 1.6.38l2.45-2.45 4.55 3.35c.6.45 1.45.1 1.6-.62l2.85-13.4c.2-.95-.6-1.6-1.45-1.3z"/><path class="i2" d="m7.7 14.1 9.4-6-6.5 7.1-.4 3.6"/>'+c,
-      max:'<svg viewBox="-8 -8 116 116" fill="none" aria-hidden="true" class="rdi"><path class="i1" vector-effect="non-scaling-stroke" stroke-width="1.7" stroke-linejoin="round" d="'+maxOuter+'"/><path class="i2" vector-effect="non-scaling-stroke" stroke-width="1.7" stroke-linejoin="round" d="'+maxInner+'"/></svg>',
+      tg:'<svg viewBox="0 0 240 240" aria-hidden="true" class="rdi rdb"><circle class="rdb-tg" cx="120" cy="120" r="120"/><path class="rdb-w" d="M54.3 118.8c35-15.2 58.3-25.3 70-30.2 33.3-13.9 40.3-16.3 44.8-16.4 1 0 3.2.2 4.7 1.4 1.2 1 1.5 2.3 1.7 3.3s.4 3.1.2 4.7c-1.8 19-9.6 65.1-13.6 86.3-1.7 9-5 12-8.2 12.3-7 .6-12.3-4.6-19-9-10.6-6.9-16.5-11.2-26.8-18-11.9-7.8-4.2-12.1 2.6-19.1 1.8-1.8 32.5-29.8 33.1-32.3.1-.3.1-1.5-.6-2.1-.7-.6-1.7-.4-2.5-.2-1.1.2-17.9 11.4-50.6 33.5-4.8 3.3-9.1 4.9-13 4.8-4.3-.1-12.5-2.4-18.7-4.4-7.5-2.4-13.5-3.7-13-7.9.3-2.2 3.3-4.4 8.9-6.7z"/></svg>',
+      max:'<svg viewBox="0 0 100 100" aria-hidden="true" class="rdi rdb"><path class="rdb-max" fill-rule="evenodd" d="'+maxOuter+maxInner+'"/></svg>',
       call:o+'<path class="i1" d="M20.5 16.6v2.6a1.8 1.8 0 0 1-2 1.8A17.6 17.6 0 0 1 3 5.5a1.8 1.8 0 0 1 1.8-2h2.6a1.8 1.8 0 0 1 1.8 1.5c.1.8.3 1.6.6 2.4a1.8 1.8 0 0 1-.4 1.9L8.3 10.4a14.4 14.4 0 0 0 5.3 5.3l1.1-1.1a1.8 1.8 0 0 1 1.9-.4c.8.3 1.6.5 2.4.6a1.8 1.8 0 0 1 1.5 1.8z"/><path class="i2" d="M14.6 3.2a6.8 6.8 0 0 1 6.2 6.2M14.4 6.6a3.4 3.4 0 0 1 3 3"/>'+c,
-      vk:o+'<rect class="i1" x="3" y="3" width="18" height="18" rx="5.5"/><path class="i2" d="M7.2 9c.3 3.7 2.2 6 5.2 6M12.2 9v6M12.2 12.1c1.4-.2 2.7-1.5 3.1-3.1M12.2 12.1c1.5.3 2.8 1.4 3.4 2.9"/>'+c,
-      dzen:o+'<circle class="i1" cx="12" cy="12" r="9"/><path class="i2" d="M12 6.2c.3 3.1 2.7 5.5 5.8 5.8-3.1.3-5.5 2.7-5.8 5.8-.3-3.1-2.7-5.5-5.8-5.8 3.1-.3 5.5-2.7 5.8-5.8z"/>'+c,
+      vk:'<svg viewBox="0 0 240 240" aria-hidden="true" class="rdi rdb"><rect class="rdb-vk" width="240" height="240" rx="60"/><path class="rdb-w" d="M127.7 172.9c-54.7 0-85.9-37.5-87.2-99.9h27.4c.9 45.8 21.1 65.2 37.1 69.2V73h25.8v39.5c15.8-1.7 32.4-19.7 38-39.5h25.8c-4.3 24.4-22.3 42.4-35 49.8 12.8 6 33.4 21.7 41.2 50.1h-28.4c-6.1-19-21.3-33.7-41.6-35.7v35.7z"/></svg>',
+      dzen:'<svg viewBox="0 0 240 240" aria-hidden="true" class="rdi rdb"><circle class="rdb-dz" cx="120" cy="120" r="120"/><path class="rdb-w" d="M120 36c2 45.6 38.4 82 84 84-45.6 2-82 38.4-84 84-2-45.6-38.4-82-84-84 45.6-2 82-38.4 84-84z"/></svg>',
       rutube:o+'<rect class="i1" x="3" y="3" width="18" height="18" rx="5.5"/><path class="i2" d="M9 16.5v-9h3.9a2.3 2.3 0 0 1 0 4.6H9M12.2 12.1l3 4.4"/>'+c,
       menu:o+'<path class="i1" d="M4 7h16M4 12h16"/><path class="i2" d="M4 17h9"/>'+c,
       mail:o+'<rect class="i1" x="3" y="5" width="18" height="14" rx="3"/><path class="i2" d="m4 7.5 8 5.5 8-5.5"/>'+c,
       pin:o+'<path class="i1" d="M12 21s-7-6.1-7-11.3A7 7 0 0 1 19 9.7C19 14.9 12 21 12 21z"/><circle class="i2" cx="12" cy="9.7" r="2.4"/>'+c
     };
   })();
+  if(!document.getElementById('rd-maxg')){var g=document.createElementNS('http://www.w3.org/2000/svg','svg');g.setAttribute('width','0');g.setAttribute('height','0');g.setAttribute('aria-hidden','true');g.style.cssText='position:absolute;width:0;height:0;overflow:hidden';g.innerHTML='<defs><linearGradient id="rd-maxg" x1="0" y1="100" x2="100" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00EAFF"/><stop offset=".35" stop-color="#1591FF"/><stop offset=".65" stop-color="#3C22FE"/><stop offset="1" stop-color="#8419FF"/></linearGradient></defs>';(document.body||document.documentElement).appendChild(g);}
   var ic={tours:I.tours,tg:I.tg,max:I.max,menu:I.menu,call2:I.call};
   var bar=document.createElement('nav'); bar.className='rd-tabbar';
   var path=location.pathname.replace(P,'')||'/';
@@ -199,7 +200,7 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
       var box=document.createElement('div');box.className='rd-loyal';
       start.parentNode.insertBefore(box,start);
       var n=start;while(n){var nx=n.nextElementSibling;box.appendChild(n);if(n===qr)break;n=nx}
-      qr.classList.add('rd-qr');qr.src=src(qr);
+      qr.classList.add('rd-qr');qr.src=(qr.alt&&qr.alt.indexOf('/storage/')===0)?'https://kvadro93.ru'+qr.alt:src(qr);qr.alt='QR-код программы лояльности';
       
       cap.style.gridRow='7';
     });
@@ -307,7 +308,7 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
     if(fa&&!document.querySelector('.rd-fsoc')){
       var r=document.createElement('div'); r.className='rd-fsoc';
       [['https://t.me/Kvadro093','tg','Telegram'],[MAXU,'max','MAX'],['https://vk.com/kvadrogelendzhik','vk','ВКонтакте'],['https://dzen.ru/parkkvadro93','dzen','Дзен']].forEach(function(x){
-        var a=document.createElement('a'); a.href=x[0]; a.target='_blank'; a.rel='nofollow noopener'; a.title=x[2]; a.setAttribute('aria-label',x[2]); a.innerHTML=I[x[1]]; r.appendChild(a);
+        var a=document.createElement('a'); a.href=x[0]; a.target='_blank'; a.rel='nofollow noopener'; a.title=x[2]; a.setAttribute('aria-label',x[2]); a.className='rdb--'+x[1]; a.innerHTML=I[x[1]]; r.appendChild(a);
       });
       fa.parentNode.insertBefore(r,fa.nextSibling);
     }
@@ -321,4 +322,12 @@ if(document.readyState==='complete') run(); else window.addEventListener('load',
     var ss=i.getAttribute('srcset')||''; var m=ss.match(/(https:[^\s,]+\.jpe?g)/i); if(!m) return;
     i.dataset.rdFix=1; i.removeAttribute('srcset'); i.src=m[1];
   },true);
+})();
+// r46: картинки из админки (/storage/...) на копии берём с kvadro93.ru (QR программы лояльности и т.п.)
+(function(){
+  function fix(){document.querySelectorAll('img[src^="/storage/"],img[data-normal^="/storage/"]').forEach(function(i){
+    ['src','data-normal'].forEach(function(a){var v=i.getAttribute(a); if(v&&v.indexOf('/storage/')===0) i.setAttribute(a,'https://kvadro93.ru'+v);});
+  });}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fix); else fix();
+  setTimeout(fix,1200);
 })();
