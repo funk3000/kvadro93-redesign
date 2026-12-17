@@ -1099,3 +1099,8 @@ html body .splash.main-slider .swiper-wrapper{height:100%!important}
 html body .splash.main-slider .swiper-wrapper .swiper-slide{height:100%!important;min-height:0!important;max-height:none!important}
 html body .splash.main-slider .swiper-slide .main-slider__content{height:auto!important;min-height:0!important;padding-bottom:0!important;margin-top:auto!important}
 @media (min-width:768px) and (max-width:900px){html body .splash.main-slider .swiper-wrapper .swiper-slide{padding-bottom:132px!important}}
+/* r48: полоска быстрых ссылок на баннере убрана по просьбе */
+html body .rd-hero-strip{display:none!important}
+html body .splash.main-slider .swiper-wrapper .swiper-slide{padding-bottom:64px!important}
+@media (max-width:900px){html body .splash.main-slider .swiper-wrapper .swiper-slide{padding-bottom:72px!important}}
+@media (max-width:767px){html body .splash.main-slider .swiper-wrapper .swiper-slide{padding-bottom:40px!important}}
